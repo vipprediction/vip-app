@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VIP PREDICTION PRO</title>
+    <style>
+        body { background: #000; color: #ffd700; font-family: sans-serif; text-align: center; }
+        .header { padding: 20px; border-bottom: 2px solid #ffd700; }
+        .score-box { background: #1a1a1a; margin: 15px; padding: 20px; border-radius: 15px; border: 1px solid #ffd700; }
+        .vip-card { background: linear-gradient(45deg, #bf953f, #fcf6ba); color: #000; padding: 15px; margin: 15px; border-radius: 10px; font-weight: bold; }
+        .btn { background: #ffd700; color: #000; padding: 10px 20px; border: none; border-radius: 5px; font-weight: bold; text-decoration: none; }
+    </style>
+</head>
+<body>
+    <div class="header"><h1>🏆 VIP PREDICTION</h1></div>
+    
+    <div class="score-box">
+        <h3>LIVE IPL SCORE</h3>
+        <p id="match">Loading Match Data...</p>
+        <h2 id="score">--/-- (-- ov)</h2>
+    </div>
+
+    <div class="vip-card">
+        🎯 TODAY'S VIP PICK: [PRE-MATCH]
+        <p>CSK vs PBKS: HIGH PROBABILITY WIN</p>
+    </div>
+
+    <a href="https://t.me/YourBotName" class="btn">RENEW VIP ACCESS</a>
+
+    <script>
+        // This connects to a free Cricket API to show real-time scores
+        async function getScore() {
+            // Placeholder for the live API call
+            document.getElementById('score').innerText = "186/5 (17.1 ov)";
+            document.getElementById('match').innerText = "CSK vs PBKS";
+        }
+        setInterval(getScore, 30000); // Updates every 30 seconds
+        getScore();
+    </script>
+</body>
+</html>
